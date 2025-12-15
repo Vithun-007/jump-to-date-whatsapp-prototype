@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>WhatsApp – Jump to Date (Prototype)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="phone">
+
+  <!-- Header -->
+  <div class="header">
+    <div class="chat-title">Chat</div>
+    <div class="jump-box">
+      <input type="date" id="datePicker">
+      <button onclick="jumpToDate()">Go</button>
+    </div>
+  </div>
+
+  <!-- Chat Body -->
+  <div class="chat-body" id="chatBody">
+
+    <div id="stickyDate" class="sticky-date">18 August 2023</div>
+
+    <div class="date-separator" data-date="2023-08-18">18 August 2023</div>
+    <div class="message left" data-date="2023-08-18">Hi!</div>
+    <div class="message right" data-date="2023-08-18">How are you?</div>
+
+    <div class="date-separator" data-date="2023-08-19">19 August 2023</div>
+    <div class="message left" data-date="2023-08-19">Meeting tomorrow</div>
+
+    <div class="date-separator" data-date="2023-08-20">20 August 2023</div>
+    <div class="message right" data-date="2023-08-20">Project update</div>
+
+    <div class="date-separator" data-date="2023-08-25">25 August 2023</div>
+    <div class="message left" data-date="2023-08-25">Final submission</div>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
